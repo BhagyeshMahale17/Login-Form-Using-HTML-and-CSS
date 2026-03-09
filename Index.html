@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="">
+   <div class="main">
+   
+    <div class="outer">
+        <H1>Login Here!</H1>
+        <label for="Username"> Username</label>
+        <br>
+        <br>
+        <input type="text" id="Username" placeholder="Enter your username" required>
+        <br>
+        <br>
+        
+        <label for="Password"> Password</label>
+        <br>
+        <br>
+        <input type="password"  id="Password" placeholder="Enter your password" required>
+        <br>
+        <br>
+       <div class="gender">
+        <p>Select Gender</p>
+        <input type="radio" name="gender" id="male" required>Male<br>
+        <input type="radio" name="gender" id="female" required>Female<br>
+        <input type="radio" name="gender" id="other" required>Other<br>
+        </div>
+        <br>
+        <div class="courses">
+            <p>Select Couses</p>
+            <br>
+            <input type="checkbox" name="courses" id="html" >HTML<br>
+            <input type="checkbox" name="courses" id="css" >CSS<br>
+            <input type="checkbox" name="courses" id="js">JS<br>
+        </div>
+
+        <div class="dob">
+            <p>Date Of Birth</p>
+            <input type="date">
+        </div>
+        <input type="submit" id="button" value="submit" />
+        <input type="reset" id="button" value="reset" />
+
+    </div>
+   
+</div>
+</form>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
